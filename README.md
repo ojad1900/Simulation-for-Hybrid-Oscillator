@@ -1,6 +1,6 @@
 # Simulation-for-Hybrid-Oscillator
 
-This repository contains the minimal code, `sim.py`, to run the stochastic simulation and regenerate **Figure 2** of the manuscript:
+This repository contains the minimal code, `sim.py`, to run the stochastic simulation and regenerate **Figure 2** of the manuscript (`displacement.pdf` in the repository):
 
 > Classical-quantum oscillators as diffusive processes in phase space (PRA submission)
 
